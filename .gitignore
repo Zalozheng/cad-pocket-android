@@ -1,0 +1,21 @@
+.gradle/
+.gradle-home/
+.idea/
+local.properties
+**/build/
+**/.cxx/
+*.iml
+captures/
+.DS_Store
+
+# Signing keys and passwords must never be committed.
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Do not publish users' drawings.
+*.dwg
+*.dxf
+!fixtures/**/*.dxf
+
