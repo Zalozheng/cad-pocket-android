@@ -10,8 +10,8 @@
 
 - 通过 Android 系统文件选择器读取本机、网盘或 U 盘中的文件（不申请全盘存储权限）
 - 离线解析 ASCII DXF，以及通过 GNU LibreDWG 读取 DWG
-- 支持 `LINE`、`LWPOLYLINE`、`CIRCLE`、`ARC`、`POINT`、`TEXT`、`MTEXT` 图元
-- 双指缩放、拖动画布、适配全图
+- 支持 `LINE`、`LWPOLYLINE`、`CIRCLE`、`ARC`、`POINT`、`TEXT`、`MTEXT`、`DIMENSION`、`SOLID`、`HATCH` 图元
+- 双指缩放、拖动画布、智能适配主体图形（避免远处杂线和图框将主图缩得过小）
 - 以矢量方式导出 A4 PDF
 - 显示文件名、大小、图元数量及图纸范围
 

@@ -30,6 +30,16 @@ public final class DxfInspect {
                     System.out.printf("TEXT %.3f,%.3f h=%.3f value=%s color=%d%n", v.x, v.y, v.height, v.value, v.color);
                 }
             }
+            System.out.println("entities touching overall extremes:");
+            for (CadDocument.Entity entity : doc.entities) {
+                CadDocument.Bounds b = new CadDocument.Bounds();
+                entity.includeIn(b);
+                if (b.isValid() && (b.minX <= doc.bounds.minX || b.maxX >= doc.bounds.maxX
+                        || b.minY <= doc.bounds.minY || b.maxY >= doc.bounds.maxY)) {
+                    System.out.printf("%s %.3f,%.3f -> %.3f,%.3f%n",
+                            entity.getClass().getSimpleName(), b.minX, b.minY, b.maxX, b.maxY);
+                }
+            }
         }
     }
 }
